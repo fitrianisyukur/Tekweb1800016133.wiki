@@ -1,10 +1,10 @@
-Nama: Fitriani Syukur
-Nim: 1800016133
-Kelas Praktikum: D
-Kelas Teori: C
+## Nama: Fitriani Syukur
+## Nim: 1800016133
+## Kelas Praktikum: D
+## Kelas Teori: C
 
-*Langkah-langkah dalam pembuatan Aplikasi Buku Alamat:*
-1. Membuka CMD, kemudian kita membuat folder dengan nama folder buku-alamat, sintak nya adalah *ng new buku-alamat* kemudian kita tunggu beberapa saat sampai muncul alamat localhost-nya.
+**Langkah-langkah dalam pembuatan Aplikasi Buku Alamat:**
+1. Membuka CMD, kemudian kita membuat folder dengan nama folder buku-alamat, sintak nya adalah ***ng new buku-alamat*** kemudian kita tunggu beberapa saat sampai muncul alamat localhost-nya.
 
 ![image](https://user-images.githubusercontent.com/62318131/79052941-0921b800-7c64-11ea-8c94-82ef15b8b503.png)
 
